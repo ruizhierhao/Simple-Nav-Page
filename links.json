@@ -1013,16 +1013,16 @@
     "section": "实用在线工具",
     "items": [
       {
-        "title": "PDF处理工具大全",
-        "url": "https://tool.884785.xyz/zh/",
-        "desc": "PDF在线处理工具",
-        "data-desc": "PDF在线工具箱、拼接合并、拆分压缩等",
+        "title": "PDF格式转换工具",
+        "url": "https://www.pdfgear.com/zh/online-tools/",
+        "desc": "PDF在线格式转换工具",
+        "data-desc": "PDF在线格式转换",
         "icon": "icons/logos/pdf.png"
       },
       {
-        "title": "PDF工具",
+        "title": "PDF合并工具",
         "url": "https://pdf.884785.xyz/",
-        "desc": "PDF在线合并工具",
+        "desc": "PDF在线合并处理工具",
         "data-desc": "PDF在线处理、拼接合并、拆分压缩等",
         "icon": "icons/logos/pdf.png"
       },
